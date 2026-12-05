@@ -1,0 +1,19 @@
+{
+  "name": "单词记背器 · 网页版",
+  "short_name": "单词记背器",
+  "description": "教材同步单词记忆、考试词包与可打印笔记",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef4fb",
+  "theme_color": "#17395f",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

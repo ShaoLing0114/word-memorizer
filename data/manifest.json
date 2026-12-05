@@ -1,0 +1,1353 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-05-packs",
+ "dictCount": 26597,
+ "formCount": 27845,
+ "books": [
+  {
+   "id": "PEPXiaoXue3_1",
+   "name": "人教版 三年级上册",
+   "short": "3上",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 64
+  },
+  {
+   "id": "PEPXiaoXue3_2",
+   "name": "人教版 三年级下册",
+   "short": "3下",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 72
+  },
+  {
+   "id": "PEPXiaoXue4_1",
+   "name": "人教版 四年级上册",
+   "short": "4上",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 84
+  },
+  {
+   "id": "PEPXiaoXue4_2",
+   "name": "人教版 四年级下册",
+   "short": "4下",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 104
+  },
+  {
+   "id": "PEPXiaoXue5_1",
+   "name": "人教版 五年级上册",
+   "short": "5上",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 131
+  },
+  {
+   "id": "PEPXiaoXue5_2",
+   "name": "人教版 五年级下册",
+   "short": "5下",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 156
+  },
+  {
+   "id": "PEPXiaoXue6_1",
+   "name": "人教版 六年级上册",
+   "short": "6上",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 130
+  },
+  {
+   "id": "PEPXiaoXue6_2",
+   "name": "人教版 六年级下册",
+   "short": "6下",
+   "version": "人教版",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 108
+  },
+  {
+   "id": "EP_BSXX3_1",
+   "name": "北师大版（小学） 三年级上册",
+   "short": "3上",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 67
+  },
+  {
+   "id": "EP_BSXX3_2",
+   "name": "北师大版（小学） 三年级下册",
+   "short": "3下",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 77
+  },
+  {
+   "id": "EP_BSXX4_1",
+   "name": "北师大版（小学） 四年级上册",
+   "short": "4上",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 105
+  },
+  {
+   "id": "EP_BSXX4_2",
+   "name": "北师大版（小学） 四年级下册",
+   "short": "4下",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 98
+  },
+  {
+   "id": "EP_BSXX5_1",
+   "name": "北师大版（小学） 五年级上册",
+   "short": "5上",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 89
+  },
+  {
+   "id": "EP_BSXX5_2",
+   "name": "北师大版（小学） 五年级下册",
+   "short": "5下",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 79
+  },
+  {
+   "id": "EP_BSXX6_1",
+   "name": "北师大版（小学） 六年级上册",
+   "short": "6上",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 136
+  },
+  {
+   "id": "EP_BSXX6_2",
+   "name": "北师大版（小学） 六年级下册",
+   "short": "6下",
+   "version": "北师大版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 46
+  },
+  {
+   "id": "EP_CDXX3_1",
+   "name": "重大版（小学） 三年级上册",
+   "short": "3上",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 118
+  },
+  {
+   "id": "EP_CDXX3_2",
+   "name": "重大版（小学） 三年级下册",
+   "short": "3下",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 106
+  },
+  {
+   "id": "EP_CDXX4_1",
+   "name": "重大版（小学） 四年级上册",
+   "short": "4上",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 117
+  },
+  {
+   "id": "EP_CDXX4_2",
+   "name": "重大版（小学） 四年级下册",
+   "short": "4下",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 90
+  },
+  {
+   "id": "EP_CDXX5_1",
+   "name": "重大版（小学） 五年级上册",
+   "short": "5上",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 98
+  },
+  {
+   "id": "EP_CDXX5_2",
+   "name": "重大版（小学） 五年级下册",
+   "short": "5下",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 97
+  },
+  {
+   "id": "EP_CDXX6_1",
+   "name": "重大版（小学） 六年级上册",
+   "short": "6上",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 89
+  },
+  {
+   "id": "EP_CDXX6_2",
+   "name": "重大版（小学） 六年级下册",
+   "short": "6下",
+   "version": "重大版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 133
+  },
+  {
+   "id": "EP_HJXX3_1",
+   "name": "沪教版（小学） 三年级上册",
+   "short": "3上",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 106
+  },
+  {
+   "id": "EP_HJXX3_2",
+   "name": "沪教版（小学） 三年级下册",
+   "short": "3下",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 113
+  },
+  {
+   "id": "EP_HJXX4_1",
+   "name": "沪教版（小学） 四年级上册",
+   "short": "4上",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 139
+  },
+  {
+   "id": "EP_HJXX4_2",
+   "name": "沪教版（小学） 四年级下册",
+   "short": "4下",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 150
+  },
+  {
+   "id": "EP_HJXX5_1",
+   "name": "沪教版（小学） 五年级上册",
+   "short": "5上",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 164
+  },
+  {
+   "id": "EP_HJXX5_2",
+   "name": "沪教版（小学） 五年级下册",
+   "short": "5下",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 165
+  },
+  {
+   "id": "EP_HJXX6_1",
+   "name": "沪教版（小学） 六年级上册",
+   "short": "6上",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 134
+  },
+  {
+   "id": "EP_HJXX6_2",
+   "name": "沪教版（小学） 六年级下册",
+   "short": "6下",
+   "version": "沪教版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 137
+  },
+  {
+   "id": "EP_JKXX3_1",
+   "name": "教科版 EEC（小学） 三年级上册",
+   "short": "3上",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 174
+  },
+  {
+   "id": "EP_JKXX3_2",
+   "name": "教科版 EEC（小学） 三年级下册",
+   "short": "3下",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 129
+  },
+  {
+   "id": "EP_JKXX4_1",
+   "name": "教科版 EEC（小学） 四年级上册",
+   "short": "4上",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 97
+  },
+  {
+   "id": "EP_JKXX4_2",
+   "name": "教科版 EEC（小学） 四年级下册",
+   "short": "4下",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 122
+  },
+  {
+   "id": "EP_JKXX5_1",
+   "name": "教科版 EEC（小学） 五年级上册",
+   "short": "5上",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 110
+  },
+  {
+   "id": "EP_JKXX5_2",
+   "name": "教科版 EEC（小学） 五年级下册",
+   "short": "5下",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 160
+  },
+  {
+   "id": "EP_JKXX6_1",
+   "name": "教科版 EEC（小学） 六年级上册",
+   "short": "6上",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 152
+  },
+  {
+   "id": "EP_JKXX6_2",
+   "name": "教科版 EEC（小学） 六年级下册",
+   "short": "6下",
+   "version": "教科版 EEC（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 121
+  },
+  {
+   "id": "EP_JYXX3_1",
+   "name": "冀教版（小学） 三年级上册",
+   "short": "3上",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 176
+  },
+  {
+   "id": "EP_JYXX3_2",
+   "name": "冀教版（小学） 三年级下册",
+   "short": "3下",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 203
+  },
+  {
+   "id": "EP_JYXX4_1",
+   "name": "冀教版（小学） 四年级上册",
+   "short": "4上",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 241
+  },
+  {
+   "id": "EP_JYXX4_2",
+   "name": "冀教版（小学） 四年级下册",
+   "short": "4下",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 261
+  },
+  {
+   "id": "EP_JYXX5_1",
+   "name": "冀教版（小学） 五年级上册",
+   "short": "5上",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 272
+  },
+  {
+   "id": "EP_JYXX5_2",
+   "name": "冀教版（小学） 五年级下册",
+   "short": "5下",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 211
+  },
+  {
+   "id": "EP_JYXX6_1",
+   "name": "冀教版（小学） 六年级上册",
+   "short": "6上",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 194
+  },
+  {
+   "id": "EP_JYXX6_2",
+   "name": "冀教版（小学） 六年级下册",
+   "short": "6下",
+   "version": "冀教版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 189
+  },
+  {
+   "id": "EP_KPXX3_1",
+   "name": "科普版（小学） 三年级上册",
+   "short": "3上",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 82
+  },
+  {
+   "id": "EP_KPXX3_2",
+   "name": "科普版（小学） 三年级下册",
+   "short": "3下",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 91
+  },
+  {
+   "id": "EP_KPXX4_1",
+   "name": "科普版（小学） 四年级上册",
+   "short": "4上",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 80
+  },
+  {
+   "id": "EP_KPXX4_2",
+   "name": "科普版（小学） 四年级下册",
+   "short": "4下",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 111
+  },
+  {
+   "id": "EP_KPXX5_1",
+   "name": "科普版（小学） 五年级上册",
+   "short": "5上",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 117
+  },
+  {
+   "id": "EP_KPXX5_2",
+   "name": "科普版（小学） 五年级下册",
+   "short": "5下",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 116
+  },
+  {
+   "id": "EP_KPXX6_1",
+   "name": "科普版（小学） 六年级上册",
+   "short": "6上",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 94
+  },
+  {
+   "id": "EP_KPXX6_2",
+   "name": "科普版（小学） 六年级下册",
+   "short": "6下",
+   "version": "科普版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 80
+  },
+  {
+   "id": "EP_YLXX3_1",
+   "name": "译林版（小学） 三年级上册",
+   "short": "3上",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "上册",
+   "count": 91
+  },
+  {
+   "id": "EP_YLXX3_2",
+   "name": "译林版（小学） 三年级下册",
+   "short": "3下",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "三年级",
+   "term": "下册",
+   "count": 122
+  },
+  {
+   "id": "EP_YLXX4_1",
+   "name": "译林版（小学） 四年级上册",
+   "short": "4上",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "上册",
+   "count": 123
+  },
+  {
+   "id": "EP_YLXX4_2",
+   "name": "译林版（小学） 四年级下册",
+   "short": "4下",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "四年级",
+   "term": "下册",
+   "count": 117
+  },
+  {
+   "id": "EP_YLXX5_1",
+   "name": "译林版（小学） 五年级上册",
+   "short": "5上",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "上册",
+   "count": 143
+  },
+  {
+   "id": "EP_YLXX5_2",
+   "name": "译林版（小学） 五年级下册",
+   "short": "5下",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "五年级",
+   "term": "下册",
+   "count": 151
+  },
+  {
+   "id": "EP_YLXX6_1",
+   "name": "译林版（小学） 六年级上册",
+   "short": "6上",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 164
+  },
+  {
+   "id": "EP_YLXX6_2",
+   "name": "译林版（小学） 六年级下册",
+   "short": "6下",
+   "version": "译林版（小学）",
+   "stage": "小学",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 116
+  },
+  {
+   "id": "PEPChuZhong7_1",
+   "name": "人教版 七年级上册",
+   "short": "7上",
+   "version": "人教版",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 392
+  },
+  {
+   "id": "PEPChuZhong7_2",
+   "name": "人教版 七年级下册",
+   "short": "7下",
+   "version": "人教版",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 492
+  },
+  {
+   "id": "PEPChuZhong8_1",
+   "name": "人教版 八年级上册",
+   "short": "8上",
+   "version": "人教版",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 419
+  },
+  {
+   "id": "PEPChuZhong8_2",
+   "name": "人教版 八年级下册",
+   "short": "8下",
+   "version": "人教版",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 463
+  },
+  {
+   "id": "PEPChuZhong9_1",
+   "name": "人教版 九年级全一册",
+   "short": "九全",
+   "version": "人教版",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 551
+  },
+  {
+   "id": "EP_BSZX7_1",
+   "name": "北师大版（初中） 七年级上册",
+   "short": "7上",
+   "version": "北师大版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 543
+  },
+  {
+   "id": "EP_BSZX7_2",
+   "name": "北师大版（初中） 七年级下册",
+   "short": "7下",
+   "version": "北师大版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 498
+  },
+  {
+   "id": "EP_BSZX8_1",
+   "name": "北师大版（初中） 八年级上册",
+   "short": "8上",
+   "version": "北师大版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 405
+  },
+  {
+   "id": "EP_BSZX8_2",
+   "name": "北师大版（初中） 八年级下册",
+   "short": "8下",
+   "version": "北师大版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 397
+  },
+  {
+   "id": "EP_BSZX9_1",
+   "name": "北师大版（初中） 九年级全一册",
+   "short": "9上",
+   "version": "北师大版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 491
+  },
+  {
+   "id": "EP_HJZX7_1",
+   "name": "沪教版（初中） 七年级上册",
+   "short": "7上",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 216
+  },
+  {
+   "id": "EP_HJZX7_2",
+   "name": "沪教版（初中） 七年级下册",
+   "short": "7下",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 232
+  },
+  {
+   "id": "EP_HJZX8_1",
+   "name": "沪教版（初中） 八年级上册",
+   "short": "8上",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 242
+  },
+  {
+   "id": "EP_HJZX8_2",
+   "name": "沪教版（初中） 八年级下册",
+   "short": "8下",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 261
+  },
+  {
+   "id": "EP_HJZX9_1",
+   "name": "沪教版（初中） 九年级全一册",
+   "short": "9上",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 255
+  },
+  {
+   "id": "EP_HJZX9_2",
+   "name": "沪教版（初中） 九年级下册",
+   "short": "9下",
+   "version": "沪教版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "下册",
+   "count": 195
+  },
+  {
+   "id": "EP_JYZX7_1",
+   "name": "冀教版（初中） 七年级上册",
+   "short": "7上",
+   "version": "冀教版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 563
+  },
+  {
+   "id": "EP_JYZX7_2",
+   "name": "冀教版（初中） 七年级下册",
+   "short": "7下",
+   "version": "冀教版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 539
+  },
+  {
+   "id": "EP_JYZX8_1",
+   "name": "冀教版（初中） 八年级上册",
+   "short": "8上",
+   "version": "冀教版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 436
+  },
+  {
+   "id": "EP_JYZX8_2",
+   "name": "冀教版（初中） 八年级下册",
+   "short": "8下",
+   "version": "冀教版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 505
+  },
+  {
+   "id": "EP_JYZX9_1",
+   "name": "冀教版（初中） 九年级全一册",
+   "short": "9上",
+   "version": "冀教版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 647
+  },
+  {
+   "id": "EP_LJZX6_1",
+   "name": "鲁教版（五四学制） 六年级上册",
+   "short": "6上",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "六年级",
+   "term": "上册",
+   "count": 364
+  },
+  {
+   "id": "EP_LJZX6_2",
+   "name": "鲁教版（五四学制） 六年级下册",
+   "short": "6下",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "六年级",
+   "term": "下册",
+   "count": 431
+  },
+  {
+   "id": "EP_LJZX7_1",
+   "name": "鲁教版（五四学制） 七年级上册",
+   "short": "7上",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 397
+  },
+  {
+   "id": "EP_LJZX7_2",
+   "name": "鲁教版（五四学制） 七年级下册",
+   "short": "7下",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 398
+  },
+  {
+   "id": "EP_LJZX8_1",
+   "name": "鲁教版（五四学制） 八年级上册",
+   "short": "8上",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 415
+  },
+  {
+   "id": "EP_LJZX8_2",
+   "name": "鲁教版（五四学制） 八年级下册",
+   "short": "8下",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 367
+  },
+  {
+   "id": "EP_LJZX9_1",
+   "name": "鲁教版（五四学制） 九年级全一册",
+   "short": "9上",
+   "version": "鲁教版（五四学制）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 451
+  },
+  {
+   "id": "EP_WY20247_1",
+   "name": "外研版（2024） 七年级上册",
+   "short": "7上",
+   "version": "外研版（2024）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 293
+  },
+  {
+   "id": "EP_YLZX7_1",
+   "name": "译林版（初中） 七年级上册",
+   "short": "7上",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 370
+  },
+  {
+   "id": "EP_YLZX7_2",
+   "name": "译林版（初中） 七年级下册",
+   "short": "7下",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 458
+  },
+  {
+   "id": "EP_YLZX8_1",
+   "name": "译林版（初中） 八年级上册",
+   "short": "8上",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 487
+  },
+  {
+   "id": "EP_YLZX8_2",
+   "name": "译林版（初中） 八年级下册",
+   "short": "8下",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 391
+  },
+  {
+   "id": "EP_YLZX9_1",
+   "name": "译林版（初中） 九年级全一册",
+   "short": "9上",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "全一册",
+   "count": 446
+  },
+  {
+   "id": "EP_YLZX9_2",
+   "name": "译林版（初中） 九年级下册",
+   "short": "9下",
+   "version": "译林版（初中）",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "下册",
+   "count": 188
+  },
+  {
+   "id": "WaiYanSheChuZhong_1",
+   "name": "外研版 七年级上册",
+   "short": "七上",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "上册",
+   "count": 619
+  },
+  {
+   "id": "WaiYanSheChuZhong_2",
+   "name": "外研版 七年级下册",
+   "short": "七下",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "七年级",
+   "term": "下册",
+   "count": 430
+  },
+  {
+   "id": "WaiYanSheChuZhong_3",
+   "name": "外研版 八年级上册",
+   "short": "八上",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "上册",
+   "count": 317
+  },
+  {
+   "id": "WaiYanSheChuZhong_4",
+   "name": "外研版 八年级下册",
+   "short": "八下",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "八年级",
+   "term": "下册",
+   "count": 263
+  },
+  {
+   "id": "WaiYanSheChuZhong_5",
+   "name": "外研版 九年级上册",
+   "short": "九上",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "上册",
+   "count": 378
+  },
+  {
+   "id": "WaiYanSheChuZhong_6",
+   "name": "外研版 九年级下册",
+   "short": "九下",
+   "version": "外研版",
+   "stage": "初中",
+   "grade": "九年级",
+   "term": "下册",
+   "count": 127
+  },
+  {
+   "id": "PEPGaoZhong_1",
+   "name": "人教版 高中必修1",
+   "short": "必1",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "必修1",
+   "term": "",
+   "count": 311
+  },
+  {
+   "id": "PEPGaoZhong_10",
+   "name": "人教版 高中选修10",
+   "short": "选10",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修10",
+   "term": "",
+   "count": 361
+  },
+  {
+   "id": "PEPGaoZhong_11",
+   "name": "人教版 高中选修11",
+   "short": "选11",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修11",
+   "term": "",
+   "count": 309
+  },
+  {
+   "id": "PEPGaoZhong_2",
+   "name": "人教版 高中必修2",
+   "short": "必2",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "必修2",
+   "term": "",
+   "count": 319
+  },
+  {
+   "id": "PEPGaoZhong_3",
+   "name": "人教版 高中必修3",
+   "short": "必3",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "必修3",
+   "term": "",
+   "count": 366
+  },
+  {
+   "id": "PEPGaoZhong_4",
+   "name": "人教版 高中必修4",
+   "short": "必4",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "必修4",
+   "term": "",
+   "count": 307
+  },
+  {
+   "id": "PEPGaoZhong_5",
+   "name": "人教版 高中必修5",
+   "short": "必5",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "必修5",
+   "term": "",
+   "count": 357
+  },
+  {
+   "id": "PEPGaoZhong_6",
+   "name": "人教版 高中选修6",
+   "short": "选6",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修6",
+   "term": "",
+   "count": 391
+  },
+  {
+   "id": "PEPGaoZhong_7",
+   "name": "人教版 高中选修7",
+   "short": "选7",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修7",
+   "term": "",
+   "count": 384
+  },
+  {
+   "id": "PEPGaoZhong_8",
+   "name": "人教版 高中选修8",
+   "short": "选8",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修8",
+   "term": "",
+   "count": 420
+  },
+  {
+   "id": "PEPGaoZhong_9",
+   "name": "人教版 高中选修9",
+   "short": "选9",
+   "version": "人教版",
+   "stage": "高中",
+   "grade": "选修9",
+   "term": "",
+   "count": 352
+  },
+  {
+   "id": "BeiShiGaoZhong_1",
+   "name": "北师大版 高中必修1",
+   "short": "必1",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "必修1",
+   "term": "",
+   "count": 226
+  },
+  {
+   "id": "BeiShiGaoZhong_10",
+   "name": "北师大版 高中选修10",
+   "short": "选10",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修10",
+   "term": "",
+   "count": 267
+  },
+  {
+   "id": "BeiShiGaoZhong_11",
+   "name": "北师大版 高中选修11",
+   "short": "选11",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修11",
+   "term": "",
+   "count": 330
+  },
+  {
+   "id": "BeiShiGaoZhong_2",
+   "name": "北师大版 高中必修2",
+   "short": "必2",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "必修2",
+   "term": "",
+   "count": 244
+  },
+  {
+   "id": "BeiShiGaoZhong_3",
+   "name": "北师大版 高中必修3",
+   "short": "必3",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "必修3",
+   "term": "",
+   "count": 295
+  },
+  {
+   "id": "BeiShiGaoZhong_4",
+   "name": "北师大版 高中必修4",
+   "short": "必4",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "必修4",
+   "term": "",
+   "count": 336
+  },
+  {
+   "id": "BeiShiGaoZhong_5",
+   "name": "北师大版 高中必修5",
+   "short": "必5",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "必修5",
+   "term": "",
+   "count": 327
+  },
+  {
+   "id": "BeiShiGaoZhong_6",
+   "name": "北师大版 高中选修6",
+   "short": "选6",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修6",
+   "term": "",
+   "count": 271
+  },
+  {
+   "id": "BeiShiGaoZhong_7",
+   "name": "北师大版 高中选修7",
+   "short": "选7",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修7",
+   "term": "",
+   "count": 334
+  },
+  {
+   "id": "BeiShiGaoZhong_8",
+   "name": "北师大版 高中选修8",
+   "short": "选8",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修8",
+   "term": "",
+   "count": 364
+  },
+  {
+   "id": "BeiShiGaoZhong_9",
+   "name": "北师大版 高中选修9",
+   "short": "选9",
+   "version": "北师大版",
+   "stage": "高中",
+   "grade": "选修9",
+   "term": "",
+   "count": 299
+  }
+ ],
+ "exam": [
+  {
+   "id": "zhongkao",
+   "name": "中考高频词汇",
+   "count": 1601
+  },
+  {
+   "id": "gaokao",
+   "name": "高考高频词汇",
+   "count": 3674
+  },
+  {
+   "id": "cet4",
+   "name": "四级核心词汇",
+   "count": 3840
+  },
+  {
+   "id": "cet6",
+   "name": "六级核心词汇",
+   "count": 5405
+  },
+  {
+   "id": "kaoyan",
+   "name": "考研（英一/英二通用）",
+   "count": 4796
+  },
+  {
+   "id": "ielts",
+   "name": "雅思核心词汇",
+   "count": 5025
+  },
+  {
+   "id": "toefl",
+   "name": "托福核心词汇",
+   "count": 6968
+  }
+ ],
+ "stages": [
+  "小学",
+  "初中",
+  "高中"
+ ],
+ "versions": [
+  "人教版",
+  "冀教版（初中）",
+  "冀教版（小学）",
+  "北师大版",
+  "北师大版（初中）",
+  "北师大版（小学）",
+  "外研版",
+  "外研版（2024）",
+  "教科版 EEC（小学）",
+  "沪教版（初中）",
+  "沪教版（小学）",
+  "科普版（小学）",
+  "译林版（初中）",
+  "译林版（小学）",
+  "重大版（小学）",
+  "鲁教版（五四学制）"
+ ],
+ "extraVersions": [
+  "冀教版（初中）",
+  "冀教版（小学）",
+  "北师大版（初中）",
+  "北师大版（小学）",
+  "外研版（2024）",
+  "教科版 EEC（小学）",
+  "沪教版（初中）",
+  "沪教版（小学）",
+  "科普版（小学）",
+  "译林版（初中）",
+  "译林版（小学）",
+  "重大版（小学）",
+  "鲁教版（五四学制）"
+ ]
+}

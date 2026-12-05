@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#17395f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="单词记背器" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./assets/icon.png" />
+  <title>单词记背器 · 网页版</title>
+  <link rel="icon" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./web.css" />
+</head>
+<body data-ui="standard">
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><img src="./assets/icon.png" alt="" /></div>
+        <div>
+          <div class="brand-name">单词记背器</div>
+          <div class="brand-sub">网页版 · 本地存储</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <div>数据保存在浏览器本机</div>
+        <div>无需安装 · 不会联网上传</div>
+        <div class="ver">v1.0 · Web</div>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="page-title">首页</h1>
+        </div>
+        <div class="top-actions">
+          <span class="chip">今日 <b id="top-today">0</b> 词</span>
+          <span class="chip">连续 <b id="top-streak">0</b> 天</span>
+        </div>
+      </header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <div id="boot" class="boot">
+    <div class="boot-card">
+      <div class="brand-mark"><img src="./assets/icon.png" alt="" /></div>
+      <h2>单词记背器 · 网页版</h2>
+      <p>正在加载教材词库…</p>
+      <div class="boot-bar"><i></i></div>
+    </div>
+  </div>
+
+  <script>
+    window.__webBooted = false;
+    window.__webFail = function (msg) {
+      if (window.__webBooted) return;
+      var boot = document.getElementById('boot');
+      if (!boot) return;
+      var fileMode = location.protocol === 'file:';
+      boot.innerHTML = '<div class="boot-card boot-error">' +
+        '<h2>页面没有加载完成</h2>' +
+        '<p>' + (fileMode ? '你正在直接打开 index.html，浏览器不允许这种方式读取词库。' : '本地服务或词库文件没有读取成功。') + '</p>' +
+        '<p class="errline">' + String(msg || '').slice(0, 300) + '</p>' +
+        '<p>正确做法：关闭这个页面，双击项目根目录的 <b>启动网页版.cmd</b>，等浏览器自动打开。</p>' +
+        '<p class="muted small">当前地址：' + location.href + '</p>' +
+        '<button class="btn primary" onclick="location.reload()">刷新重试</button>' +
+        '</div>';
+    };
+    window.addEventListener('error', function (e) {
+      if (!window.__webBooted) window.__webFail(e.message || '脚本加载失败');
+    }, true);
+    setTimeout(function () {
+      if (!window.__webBooted) window.__webFail('超过 20 秒仍未完成加载');
+    }, 20000);
+  </script>
+  <script src="./vendor/mammoth.browser.min.js" defer></script>
+  <script src="./vendor/xlsx.full.min.js" defer></script>
+  <script src="./js/app.bundle.js" defer></script>
+</body>
+</html>
